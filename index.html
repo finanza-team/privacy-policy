@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for Finanza, an expense-tracking and budgeting app.">
+  <title>Finanza — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light; --ink:#172033; --muted:#5d687b; --line:#e5e9f0; --accent:#3157d5; --bg:#f7f8fb; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    main { max-width:860px; margin:40px auto; padding:48px 56px; background:#fff; border:1px solid var(--line); border-radius:18px; box-shadow:0 8px 30px rgba(20,32,55,.06); }
+    h1 { margin:0 0 4px; font-size:2.2rem; line-height:1.2; letter-spacing:-.03em; }
+    .subtitle { color:var(--muted); margin:0 0 28px; }
+    .meta { padding:14px 18px; background:#f2f5ff; border-radius:10px; margin:24px 0 32px; }
+    h2 { margin:34px 0 10px; padding-top:8px; font-size:1.25rem; line-height:1.35; }
+    p { margin:10px 0; }
+    ul,ol { padding-left:24px; }
+    li { margin:5px 0; }
+    a { color:var(--accent); overflow-wrap:anywhere; }
+    .note { border-left:4px solid var(--accent); padding:10px 16px; background:#f7f8ff; margin:16px 0; }
+    footer { margin-top:40px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:.92rem; }
+    @media (max-width:640px) { main { margin:0; padding:28px 20px; border:0; border-radius:0; } h1 {font-size:1.8rem;} }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Finanza Privacy Policy</h1>
+  <p class="subtitle">Privacy information for the Finanza app</p>
+  <div class="meta">
+    <strong>Effective date:</strong> December 7, 2026<br>
+    <strong>Last updated:</strong> December 7, 2026
+  </div>
+
+  <h2>1. Introduction</h2>
+  <p>Welcome to Finanza (“Finanza,” “App,” “we,” “us,” or “our”). Finanza is an expense-tracking application that helps users scan receipts, extract transaction details, organize expenses, and monitor budgets.</p>
+  <p>Finanza is independently operated by an individual developer. This Privacy Policy explains how information is handled when you use Finanza, including receipt processing through Google Cloud Run and Google Gemini AI.</p>
+  <p>For privacy questions or requests, contact <a href="mailto:getfinanza@gmail.com">getfinanza@gmail.com</a>.</p>
+
+  <h2>2. Information we process</h2>
+  <p><strong>Receipt images and receipt contents.</strong> When you submit a receipt, the image may contain merchant names, transaction dates, purchased items, prices, taxes, tips, totals, currency, store locations, and payment details printed on the receipt.</p>
+  <p><strong>Saved expense information.</strong> Finanza saves the expense records returned by receipt processing, along with any expense details you enter or edit, in a SQLite database stored locally on your device. Records may include product or item name, merchant, price or amount, payment method, notes, date, and expense category. These saved expense records are not currently stored in a Finanza cloud database or synchronized across devices.</p>
+  <p><strong>Saved budget information.</strong> Finanza saves budget information in the same locally stored SQLite database on your device, including the budget category name and budget amount. This information is not currently stored in a Finanza cloud database or synchronized across devices.</p>
+  <p><strong>Technical information.</strong> The app and its infrastructure or service providers may process technical information needed to operate and secure the service. Depending on the systems in use, this may include app version, device or operating-system information, IP address, request metadata, diagnostic information, and service logs.</p>
+  <p><strong>Support communications.</strong> If you contact us, we process the information you include, such as your email address and support request, to respond to you.</p>
+  <p><strong>No user accounts currently.</strong> Finanza currently does not offer user account creation or sign-in. We therefore do not currently ask users to create an account to use the app. This may change if account functionality is introduced in a future version.</p>
+
+  <h2>3. How receipt processing works</h2>
+  <p>When you submit a receipt, Finanza sends the image to processing infrastructure running on Google Cloud Run. That infrastructure forwards the image to Google Gemini AI for analysis. Extracted information is returned to Finanza so the app can provide receipt-scanning and expense-categorization features. You can review and correct the resulting expense details.</p>
+  <div class="note"><strong>Receipt image storage:</strong> Finanza is designed not to intentionally store uploaded receipt images as permanent files. Images are submitted for processing rather than kept in a permanent receipt archive by Finanza. Temporary copies, request data, or logs may nevertheless exist within Google’s infrastructure or other systems involved in processing.</div>
+  <p>This description concerns Finanza’s intended handling and is not a guarantee about temporary technical processing or retention by Google. Google’s handling is subject to the terms, settings, and policies applicable to the particular services being used.</p>
+
+  <h2>4. How we use information</h2>
+  <p>Information is processed to:</p>
+  <ul>
+    <li>Read and interpret receipt images;</li>
+    <li>Extract transaction details and identify merchants;</li>
+    <li>Create, store, display, and organize expense records;</li>
+    <li>Save budget categories and budget amounts and show budget information;</li>
+    <li>Operate, maintain, troubleshoot, and secure Finanza;</li>
+    <li>Respond to support requests; and</li>
+    <li>Comply with applicable legal obligations.</li>
+  </ul>
+  <p>Finanza does not intend to sell personal information or use receipt contents to create advertising profiles.</p>
+
+  <h2>5. Google and other service providers</h2>
+  <p>Finanza uses Google Cloud Run as processing infrastructure and Google Gemini AI to analyze receipt images. Receipt images and instructions necessary for analysis are sent to Google for this purpose. Google may process technical metadata and information under the terms and policies applicable to the services and configuration used by Finanza.</p>
+  <p>Review the applicable documentation:</p>
+  <ul>
+    <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+    <li><a href="https://ai.google.dev/gemini-api/terms">Gemini API Terms</a></li>
+    <li><a href="https://cloud.google.com/terms">Google Cloud Terms</a></li>
+    <li><a href="https://cloud.google.com/privacy">Google Cloud Privacy</a></li>
+  </ul>
+  <p>Finanza does not control Google’s independent infrastructure operations, including retention required or permitted under the applicable service terms.</p>
+
+  <h2>6. Sharing and disclosure</h2>
+  <p>Finanza does not sell personal information. Receipt images are shared with Google services as described above to provide receipt analysis. Information may also be disclosed where reasonably necessary to comply with applicable law or valid legal process, protect the security of Finanza or its users, or address fraud or abuse.</p>
+
+  <h2>7. Data storage, retention, and deletion</h2>
+  <p>Expense records returned by receipt processing, and budget information you create, are stored in a SQLite database on the device where you use Finanza. The saved expense records may include product or item name, merchant, price or amount, payment method, notes, date, and category. Saved budget records include category name and budget amount. These expense and budget records are not currently uploaded to a Finanza-operated cloud database, linked to a user account, or synchronized across devices. Receipt images are different: when you scan a receipt, the image is transmitted to Google Cloud Run, which forwards it to Google Gemini AI for analysis. The categorized expense information is then returned to the app and saved locally in SQLite. Google and the infrastructure used for processing may process receipt images, request information, and technical logs under their applicable service terms and settings.</p>
+  <p>Expense and budget information in the local SQLite database remains on your device until it is deleted through app or device controls or otherwise removed by the operating system. Uninstalling Finanza deletes the app’s locally stored SQLite database and its expense and budget records. Clearing app data, resetting or replacing your device, or device failure may also cause these records to be permanently lost. Device backup and restore settings are controlled by your device platform and may affect whether app data is backed up or restored. Finanza does not currently provide cloud recovery or cross-device synchronization for these records.</p>
+  <p>Because Finanza currently has no user accounts and expense and budget records are stored locally, we may not be able to access, retrieve, correct, or delete those records remotely. For questions about information handled by the developer or a service provider, email <a href="mailto:getfinanza@gmail.com">getfinanza@gmail.com</a> with the subject “Finanza Privacy Request.”</p>
+
+  <h2>8. Security</h2>
+  <p>Reasonable technical and organizational measures are used to protect information handled by Finanza. No method of transmission, processing, or electronic storage is completely secure, and absolute security cannot be guaranteed.</p>
+
+  <h2>9. International processing</h2>
+  <p>Finanza may be used by people in different countries. Google’s infrastructure and other service providers may process information in countries other than the country where you live. The developer has not selected one country’s law as the exclusive governing law for the App. Mandatory privacy and data-protection laws may nevertheless apply based on where you live, where the App is offered, and how information is processed.</p>
+
+  <h2>10. Privacy rights</h2>
+  <p>Depending on where you live and which laws apply, you may have rights to request access to, correction of, deletion of, or information about the processing of your personal information. You may also have rights to object to or restrict certain processing, withdraw consent where processing is based on consent, or receive a portable copy of certain information.</p>
+  <p>The privacy rights and procedures available to you depend on the laws that apply to you and the processing. We will handle valid requests in accordance with applicable legal requirements.</p>
+  <p>To make a privacy request, email <a href="mailto:getfinanza@gmail.com">getfinanza@gmail.com</a>. We may need to verify your request before responding and will respond within the period required by applicable law.</p>
+
+  <h2>11. Children’s privacy</h2>
+  <p>Finanza is not intended for children. We do not knowingly seek to collect personal data from children in violation of applicable law. If you believe a child has provided personal information in violation of applicable law, contact <a href="mailto:getfinanza@gmail.com">getfinanza@gmail.com</a>.</p>
+
+  <h2>12. Third-party services and links</h2>
+  <p>Finanza depends on third-party services to provide its functionality. Those services may have their own privacy policies and terms. This policy does not govern the independent practices of third parties, although information sent to Google for Finanza’s receipt-processing workflow is described above.</p>
+
+  <h2>13. Changes to this policy</h2>
+  <p>This Privacy Policy may be updated to reflect changes to Finanza, its processing practices, service providers, or applicable law. The revised policy will be posted with an updated “Last updated” date. Where required by law, additional notice or consent will be provided.</p>
+
+  <h2>14. Not financial, accounting, or tax advice</h2>
+  <p>Finanza is an expense-organization tool, not a bank, financial institution, accounting firm, tax adviser, or investment adviser. Receipt extraction, categorization, and calculations may be inaccurate. You should verify records before relying on them for financial, accounting, reimbursement, or tax purposes.</p>
+
+  <h2>15. Contact</h2>
+  <p>Finanza is independently operated by an individual developer.</p>
+  <p><strong>App:</strong> Finanza<br><strong>Privacy contact:</strong> <a href="mailto:getfinanza@gmail.com">getfinanza@gmail.com</a></p>
+
+</main>
+</body>
+</html>
